@@ -1,0 +1,57 @@
+{
+  "id": "claude-sunburst-light",
+  "label": "Claude Sunburst",
+  "mode": "light",
+  "seeds": {
+    "background": "#FAF6F0",
+    "foreground": "#241A15",
+    "primary": "#B54A22",
+    "primaryForeground": "#FFFDF9",
+    "codeForeground": "#884A14",
+    "sidebar": "#F2EAE0EB",
+    "card": "#FFFDF9",
+    "homeGlow": "#D9775724",
+    "border": "#8F6A523B",
+    "cardBorder": "#A67C6147",
+    "sidebarStrong": "#EAE0D3F5",
+    "cardStrong": "#F7F1E8",
+    "borderStrong": "#7D58406B",
+    "cardBorderStrong": "#8F654B7A",
+    "link": "#A83B28",
+    "success": "#1E6B47",
+    "warning": "#8C5506",
+    "error": "#B5283C"
+  },
+  "syntax": {
+    "comment": "#756558",
+    "punctuation": "#5E5045",
+    "property": "#884A14",
+    "deleted": "#B5283C",
+    "inserted": "#1E6B47",
+    "tag": "#A83B28",
+    "constant": "#8C5506",
+    "number": "#A64617",
+    "string": "#236946",
+    "attrName": "#85520D",
+    "builtin": "#6E4396",
+    "operator": "#9E3E2E",
+    "variable": "#241A15",
+    "attrValue": "#236946",
+    "keyword": "#B5441C",
+    "function": "#25588A",
+    "className": "#824D0C",
+    "regex": "#943568"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.webp",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "auto",
+      "opacity": 0.72
+    }
+  }
+}

@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#15110F"/>
+      <stop offset="50%" stop-color="#161210"/>
+      <stop offset="100%" stop-color="#1C1511"/>
+    </linearGradient>
+
+    <radialGradient id="auraLeft" cx="10%" cy="22%" r="32%">
+      <stop offset="0%" stop-color="#EA8A60" stop-opacity="0.18"/>
+      <stop offset="52%" stop-color="#C98338" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#161210" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="auraRight" cx="92%" cy="74%" r="30%">
+      <stop offset="0%" stop-color="#E8A254" stop-opacity="0.15"/>
+      <stop offset="48%" stop-color="#C95E32" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#161210" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="auraTopRight" cx="90%" cy="16%" r="24%">
+      <stop offset="0%" stop-color="#F2C078" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#EA8A60" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#161210" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE7B3" stop-opacity="0.76"/>
+      <stop offset="50%" stop-color="#DFAA5B" stop-opacity="0.54"/>
+      <stop offset="100%" stop-color="#A86E2A" stop-opacity="0.26"/>
+    </linearGradient>
+
+    <linearGradient id="terraFlower" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD4A3"/>
+      <stop offset="48%" stop-color="#EA8A60"/>
+      <stop offset="100%" stop-color="#BD4E24"/>
+    </linearGradient>
+
+    <radialGradient id="emberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFD8A8" stop-opacity="0.86"/>
+      <stop offset="45%" stop-color="#EA8A60" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#EA8A60" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF2C6" stop-opacity="0.88"/>
+      <stop offset="45%" stop-color="#F0BC68" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#F0BC68" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="crestFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA8A60" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#D99B4E" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F5EDE2" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .float-slow { animation: floatSlow 9.2s ease-in-out infinite; }
+    .float-med { animation: floatMed 7.0s ease-in-out infinite; }
+    .twinkle-a { animation: twinkle 4.4s ease-in-out infinite; }
+    .twinkle-b { animation: twinkle 5.8s ease-in-out 1.4s infinite; }
+    .twinkle-c { animation: twinkle 4.0s ease-in-out 2.2s infinite; }
+    .spin-slow { animation: spinSlow 54s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .spin-rev { animation: spinRev 68s linear infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
+    @keyframes floatMed { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(7px); } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.44; } 50% { opacity: 0.96; } }
+    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      .float-slow, .float-med, .twinkle-a, .twinkle-b, .twinkle-c, .spin-slow, .spin-rev { animation: none !important; }
+    }
+  </style>
+
+  <!-- Warm Espresso Candlelit Salon backdrop (central 56% x:350..1250 completely clean) -->
+  <rect width="1600" height="900" fill="url(#bgDark)"/>
+  <rect width="1600" height="900" fill="url(#auraLeft)"/>
+  <rect width="1600" height="900" fill="url(#auraRight)"/>
+  <rect width="1600" height="900" fill="url(#auraTopRight)"/>
+
+  <!-- LEFT MARGIN DECORATION (x: 0..310) -->
+  <g opacity="0.9">
+    <circle cx="48" cy="112" r="186" fill="none" stroke="url(#goldLine)" stroke-width="1.2" opacity="0.56"/>
+    <circle cx="48" cy="112" r="142" fill="none" stroke="#EA8A60" stroke-width="1" stroke-dasharray="4 8" opacity="0.44" class="spin-slow"/>
+    <circle cx="48" cy="112" r="94" fill="none" stroke="url(#goldLine)" stroke-width="0.9" opacity="0.40"/>
+
+    <polyline points="68,190 136,144 202,162 248,98" fill="none" stroke="url(#goldLine)" stroke-width="1.1" opacity="0.60"/>
+    <line x1="136" y1="144" x2="112" y2="258" stroke="#EA8A60" stroke-width="0.9" stroke-dasharray="3 5" opacity="0.44"/>
+
+    <!-- Terracotta Sunburst Node -->
+    <g transform="translate(136,144)">
+      <g class="twinkle-a">
+        <circle r="26" fill="url(#emberGlow)"/>
+        <g fill="url(#terraFlower)">
+          <ellipse rx="2.4" ry="15" transform="rotate(0)"/>
+          <ellipse rx="2.4" ry="15" transform="rotate(30)"/>
+          <ellipse rx="2.4" ry="15" transform="rotate(60)"/>
+          <ellipse rx="2.4" ry="15" transform="rotate(90)"/>
+          <ellipse rx="2.4" ry="15" transform="rotate(120)"/>
+          <ellipse rx="2.4" ry="15" transform="rotate(150)"/>
+        </g>
+        <circle r="4" fill="#FFF3D6"/>
+      </g>
+    </g>
+
+    <!-- Warm Candlelit Gold Star -->
+    <g transform="translate(248,98)">
+      <g class="twinkle-b">
+        <circle r="22" fill="url(#goldGlow)"/>
+        <path d="M0,-13 Q2.2,-2.2 13,0 Q2.2,2.2 0,13 Q-2.2,2.2 -13,0 Q-2.2,-2.2 0,-13 Z" fill="#FFE2A3"/>
+      </g>
+    </g>
+
+    <!-- Floating Mid-Left Sunburst Blossom -->
+    <g transform="translate(106,438)">
+      <g class="float-slow">
+        <circle r="28" fill="url(#emberGlow)" opacity="0.54"/>
+        <g fill="url(#terraFlower)" opacity="0.88">
+          <ellipse rx="2.8" ry="19" transform="rotate(0)"/>
+          <ellipse rx="2.8" ry="19" transform="rotate(45)"/>
+          <ellipse rx="2.8" ry="19" transform="rotate(90)"/>
+          <ellipse rx="2.8" ry="19" transform="rotate(135)"/>
+        </g>
+        <circle r="5" fill="#FFF3D6"/>
+      </g>
+    </g>
+
+    <!-- Lower-left gilded botanical ribbon arcs -->
+    <path d="M-20,760 C60,692 160,722 250,820" fill="none" stroke="url(#goldLine)" stroke-width="1.2" opacity="0.46"/>
+    <path d="M-10,795 C80,735 170,765 245,860" fill="none" stroke="#EA8A60" stroke-width="0.9" stroke-dasharray="3 6" opacity="0.36"/>
+    <g transform="translate(168,754)">
+      <g class="float-med">
+        <circle r="15" fill="url(#goldGlow)" opacity="0.44"/>
+        <path d="M0,-11 Q2,-2 11,0 Q2,2 0,11 Q-2,2 -11,0 Q-2,-2 0,-11 Z" fill="#FFE2A3" opacity="0.8"/>
+      </g>
+    </g>
+
+    <!-- Subtle warm dust motes -->
+    <circle cx="64" cy="310" r="2.1" fill="#F3C67D" class="twinkle-c"/>
+    <circle cx="212" cy="278" r="1.8" fill="#EA8A60" class="twinkle-a"/>
+    <circle cx="48" cy="590" r="2" fill="#FFE2A3" class="twinkle-b"/>
+    <circle cx="228" cy="542" r="1.7" fill="#F5EDE2" class="twinkle-c"/>
+    <circle cx="88" cy="680" r="2.2" fill="#EA8A60" class="twinkle-a"/>
+    <circle cx="268" cy="708" r="1.6" fill="#F3C67D" class="twinkle-b"/>
+  </g>
+
+  <!-- RIGHT MARGIN DECORATION (x: 1290..1600) -->
+  <g opacity="0.9">
+    <!-- Upper-right gilded solar ring & sunburst blossom -->
+    <g transform="translate(1468,154)">
+      <g class="float-slow">
+        <circle r="52" fill="none" stroke="url(#goldLine)" stroke-width="1.3" opacity="0.62"/>
+        <circle r="40" fill="none" stroke="#EA8A60" stroke-width="1" stroke-dasharray="3 6" opacity="0.48"/>
+        <ellipse cx="-4" cy="4" rx="74" ry="20" transform="rotate(-22 -4 4)" fill="none" stroke="url(#goldLine)" stroke-width="1.15" opacity="0.54"/>
+        <g fill="url(#terraFlower)" opacity="0.84">
+          <ellipse rx="2.6" ry="22" transform="rotate(0)"/>
+          <ellipse rx="2.6" ry="22" transform="rotate(30)"/>
+          <ellipse rx="2.6" ry="22" transform="rotate(60)"/>
+          <ellipse rx="2.6" ry="22" transform="rotate(90)"/>
+          <ellipse rx="2.6" ry="22" transform="rotate(120)"/>
+          <ellipse rx="2.6" ry="22" transform="rotate(150)"/>
+        </g>
+        <circle r="6.5" fill="#FFF3D6"/>
+      </g>
+    </g>
+
+    <g transform="translate(1396,192)">
+      <g class="twinkle-a">
+        <circle r="18" fill="url(#goldGlow)" opacity="0.62"/>
+        <path d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12 Z" fill="#FFE2A3"/>
+      </g>
+    </g>
+
+    <!-- Mid-right subtle warm sparkles -->
+    <g transform="translate(1504,424)">
+      <g class="float-med">
+        <circle r="18" fill="url(#emberGlow)" opacity="0.54"/>
+        <path d="M0,-11 Q1.8,-1.8 11,0 Q1.8,1.8 0,11 Q-1.8,1.8 -11,0 Q-1.8,-1.8 0,-11 Z" fill="#FFB88A" opacity="0.86"/>
+      </g>
+    </g>
+    <g transform="translate(1372,492)">
+      <g class="twinkle-b">
+        <circle r="16" fill="url(#goldGlow)" opacity="0.52"/>
+        <path d="M0,-9.5 Q1.6,-1.6 9.5,0 Q1.6,1.6 0,9.5 Q-1.6,1.6 -9.5,0 Q-1.6,-1.6 0,-9.5 Z" fill="#FFE2A3" opacity="0.82"/>
+      </g>
+    </g>
+
+    <!-- Lower-right Aristocratic Open Book & Sunburst Wax-Seal Crest -->
+    <g transform="translate(1472,756)" opacity="0.82">
+      <circle r="92" fill="none" stroke="url(#goldLine)" stroke-width="1.1" stroke-dasharray="5 7" class="spin-rev"/>
+      <circle r="70" fill="none" stroke="#EA8A60" stroke-width="0.9" opacity="0.46"/>
+      <ellipse cx="0" cy="4" rx="84" ry="20" transform="rotate(-18 0 4)" fill="none" stroke="url(#goldLine)" stroke-width="0.9" opacity="0.38"/>
+
+      <!-- Minimalist Open Folio Book silhouette -->
+      <path d="M-40,18 C-26,10 -10,12 0,20 C10,12 26,10 40,18 L36,-14 C24,-20 10,-18 0,-10 C-10,-18 -24,-20 -36,-14 Z"
+            fill="url(#crestFill)" stroke="url(#goldLine)" stroke-width="1.35" stroke-linejoin="round"/>
+      <line x1="0" y1="-10" x2="0" y2="20" stroke="url(#goldLine)" stroke-width="1.1"/>
+      <!-- Rising miniature Claude Sunburst above open book -->
+      <g transform="translate(0,-28)" class="twinkle-a">
+        <g fill="url(#terraFlower)" opacity="0.92">
+          <ellipse rx="1.8" ry="12" transform="rotate(0)"/>
+          <ellipse rx="1.8" ry="12" transform="rotate(30)"/>
+          <ellipse rx="1.8" ry="12" transform="rotate(60)"/>
+          <ellipse rx="1.8" ry="12" transform="rotate(90)"/>
+          <ellipse rx="1.8" ry="12" transform="rotate(120)"/>
+          <ellipse rx="1.8" ry="12" transform="rotate(150)"/>
+        </g>
+        <circle r="3.2" fill="#FFF3D6"/>
+      </g>
+    </g>
+
+    <!-- Delicate warm dust motes on right margin -->
+    <circle cx="1348" cy="112" r="1.8" fill="#FFE2A3" class="twinkle-c"/>
+    <circle cx="1548" cy="296" r="2.1" fill="#EA8A60" class="twinkle-a"/>
+    <circle cx="1420" cy="340" r="1.6" fill="#F5EDE2" class="twinkle-b"/>
+    <circle cx="1526" cy="576" r="2.0" fill="#F3C67D" class="twinkle-c"/>
+    <circle cx="1344" cy="662" r="1.8" fill="#EA8A60" class="twinkle-a"/>
+    <circle cx="1360" cy="836" r="2.0" fill="#FFE2A3" class="twinkle-b"/>
+  </g>
+</svg>
