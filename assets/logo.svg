@@ -1,81 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Claude Sunburst Logo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <linearGradient id="sealBg" x1="15%" y1="10%" x2="85%" y2="90%">
-      <stop offset="0%" stop-color="#2D221C"/>
-      <stop offset="55%" stop-color="#191310"/>
-      <stop offset="100%" stop-color="#261913"/>
+    <radialGradient id="cBg" cx="38%" cy="30%" r="74%">
+      <stop offset="0%" stop-color="#29201B"/>
+      <stop offset="56%" stop-color="#191411"/>
+      <stop offset="100%" stop-color="#110D0B"/>
+    </radialGradient>
+    <linearGradient id="cGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFEBBF"/>
+      <stop offset="50%" stop-color="#E5B060"/>
+      <stop offset="100%" stop-color="#A66D2E"/>
     </linearGradient>
-    <linearGradient id="antiqueGold" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFE8B6"/>
-      <stop offset="50%" stop-color="#DFAA5B"/>
-      <stop offset="100%" stop-color="#A86E2A"/>
+    <linearGradient id="cRay" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD9AE"/>
+      <stop offset="50%" stop-color="#EA8A60"/>
+      <stop offset="100%" stop-color="#C4572C"/>
     </linearGradient>
-    <linearGradient id="petalGrad" x1="15%" y1="0%" x2="85%" y2="100%">
-      <stop offset="0%" stop-color="#FFD4A3"/>
-      <stop offset="45%" stop-color="#EA8456"/>
-      <stop offset="100%" stop-color="#BD4B22"/>
-    </linearGradient>
-    <linearGradient id="ribbonVelvet" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#352B27"/>
-      <stop offset="100%" stop-color="#14100E"/>
-    </linearGradient>
-    <radialGradient id="warmHalo" cx="50%" cy="50%" r="46%">
-      <stop offset="0%" stop-color="#EA8A60" stop-opacity="0.45"/>
-      <stop offset="60%" stop-color="#D99842" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#191310" stop-opacity="0"/>
+    <radialGradient id="cGlow" cx="50%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#EA8A60" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#110D0B" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <!-- Main aristocratic espresso-gold wax-seal medallion (with ~10% safe padding) -->
-  <circle cx="128" cy="132" r="92" fill="url(#sealBg)" stroke="url(#antiqueGold)" stroke-width="5"/>
-  <circle cx="128" cy="132" r="83" fill="url(#warmHalo)"/>
-  <circle cx="128" cy="132" r="78" fill="none" stroke="#F5E6D0" stroke-width="1.3" stroke-dasharray="4 6" opacity="0.52"/>
+  <!-- Minimalist architectural disc -->
+  <circle cx="128" cy="128" r="116" fill="url(#cBg)" stroke="url(#cGold)" stroke-width="3.2"/>
+  <circle cx="128" cy="128" r="102" fill="none" stroke="#E5B060" stroke-width="1.2" stroke-dasharray="3 7" opacity="0.48"/>
+  <circle cx="128" cy="128" r="96" fill="url(#cGlow)"/>
 
-  <!-- Subtle tilted gilded orbit ring -->
-  <ellipse cx="128" cy="132" rx="70" ry="23" transform="rotate(-20 128 132)" fill="none" stroke="url(#antiqueGold)" stroke-width="1.8" opacity="0.72"/>
+  <!-- Fine meridian orbital arc -->
+  <ellipse cx="128" cy="128" rx="86" ry="30" transform="rotate(-22 128 128)" fill="none" stroke="url(#cGold)" stroke-width="1.8" opacity="0.72"/>
 
-  <!-- Iconic 12-Ray Claude Chrysanthemum Sunburst Flower -->
-  <g transform="translate(128,132)">
-    <!-- Outer terracotta-gold radiating petals -->
-    <g fill="url(#petalGrad)" stroke="#FFF2D6" stroke-width="1.2">
-      <ellipse rx="8.5" ry="56" transform="rotate(0)"/>
-      <ellipse rx="8.5" ry="56" transform="rotate(30)"/>
-      <ellipse rx="8.5" ry="56" transform="rotate(60)"/>
-      <ellipse rx="8.5" ry="56" transform="rotate(90)"/>
-      <ellipse rx="8.5" ry="56" transform="rotate(120)"/>
-      <ellipse rx="8.5" ry="56" transform="rotate(150)"/>
+  <!-- Pure geometric 12-ray architectural sunburst (alternating precision tapered rays) -->
+  <g transform="translate(128,128)">
+    <!-- 6 primary sharp geometric rays -->
+    <g fill="url(#cRay)">
+      <polygon points="0,-78 5.2,-20 0,-14 -5.2,-20" transform="rotate(0)"/>
+      <polygon points="0,-78 5.2,-20 0,-14 -5.2,-20" transform="rotate(60)"/>
+      <polygon points="0,-78 5.2,-20 0,-14 -5.2,-20" transform="rotate(120)"/>
+      <polygon points="0,-78 5.2,-20 0,-14 -5.2,-20" transform="rotate(180)"/>
+      <polygon points="0,-78 5.2,-20 0,-14 -5.2,-20" transform="rotate(240)"/>
+      <polygon points="0,-78 5.2,-20 0,-14 -5.2,-20" transform="rotate(300)"/>
     </g>
-    <!-- Inner golden floral rays offset 15 deg -->
-    <g fill="#FFE2A8" opacity="0.92">
-      <ellipse rx="4.2" ry="34" transform="rotate(15)"/>
-      <ellipse rx="4.2" ry="34" transform="rotate(45)"/>
-      <ellipse rx="4.2" ry="34" transform="rotate(75)"/>
-      <ellipse rx="4.2" ry="34" transform="rotate(105)"/>
-      <ellipse rx="4.2" ry="34" transform="rotate(135)"/>
-      <ellipse rx="4.2" ry="34" transform="rotate(165)"/>
+    <!-- 6 secondary delicate golden geometric rays -->
+    <g fill="url(#cGold)">
+      <polygon points="0,-58 3.6,-20 0,-14 -3.6,-20" transform="rotate(30)"/>
+      <polygon points="0,-58 3.6,-20 0,-14 -3.6,-20" transform="rotate(90)"/>
+      <polygon points="0,-58 3.6,-20 0,-14 -3.6,-20" transform="rotate(150)"/>
+      <polygon points="0,-58 3.6,-20 0,-14 -3.6,-20" transform="rotate(210)"/>
+      <polygon points="0,-58 3.6,-20 0,-14 -3.6,-20" transform="rotate(270)"/>
+      <polygon points="0,-58 3.6,-20 0,-14 -3.6,-20" transform="rotate(330)"/>
     </g>
-    <!-- Ivory-gold cameo core -->
-    <circle r="17" fill="#FAF2E4" stroke="url(#antiqueGold)" stroke-width="3.2"/>
-    <circle r="8" fill="#D96B38"/>
-    <circle cx="-2.5" cy="-2.5" r="2.6" fill="#FFF8EC" opacity="0.9"/>
+    <!-- Minimalist hollow-gold geometric core -->
+    <circle r="17" fill="#191411" stroke="url(#cGold)" stroke-width="2.6"/>
+    <circle r="6.5" fill="#F5EDE2"/>
   </g>
-
-  <!-- Signature Claude-ojousama velvet-black & ivory hair ribbon bow at upper-right rim -->
-  <g transform="translate(190,68) rotate(28)">
-    <!-- Ivory under-tail -->
-    <path d="M2,8 L-10,42 L2,36 L14,44 Z" fill="#F5EDE2" stroke="#241A15" stroke-width="2" stroke-linejoin="round"/>
-    <!-- Black velvet ribbon tails -->
-    <path d="M-4,6 L-22,34 L-10,28 L-2,36 Z" fill="url(#ribbonVelvet)" stroke="url(#antiqueGold)" stroke-width="1.6" stroke-linejoin="round"/>
-    <path d="M8,6 L26,34 L14,28 L6,36 Z" fill="url(#ribbonVelvet)" stroke="url(#antiqueGold)" stroke-width="1.6" stroke-linejoin="round"/>
-    <!-- Bow loops -->
-    <path d="M0,0 C-18,-18 -34,-6 -24,10 C-16,18 -4,10 0,4 Z" fill="url(#ribbonVelvet)" stroke="url(#antiqueGold)" stroke-width="2" stroke-linejoin="round"/>
-    <path d="M0,0 C18,-18 34,-6 24,10 C16,18 4,10 0,4 Z" fill="url(#ribbonVelvet)" stroke="url(#antiqueGold)" stroke-width="2" stroke-linejoin="round"/>
-    <!-- Center gold knot -->
-    <circle cx="0" cy="3" r="6.5" fill="url(#antiqueGold)" stroke="#241A15" stroke-width="1.6"/>
-  </g>
-
-  <!-- Warm amber diamond sparkles -->
-  <path d="M74,174 Q76,182 84,184 Q76,186 74,194 Q72,186 64,184 Q72,182 74,174 Z" fill="#FFE6A8"/>
-  <circle cx="82" cy="86" r="2.6" fill="#EA8A60" opacity="0.9"/>
-  <circle cx="176" cy="184" r="2.4" fill="#F5EDE2" opacity="0.85"/>
 </svg>
