@@ -1,229 +1,161 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
   <defs>
+    <style>
+      .float-slow { animation: floatSlow 10s ease-in-out infinite; }
+      .float-med { animation: floatMed 7.8s ease-in-out infinite; }
+      .twinkle-a { animation: twinkle 5.0s ease-in-out infinite; }
+      .twinkle-b { animation: twinkle 6.4s ease-in-out 1.6s infinite; }
+      .spin-slow { animation: spinSlow 72s linear infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
+      @keyframes floatMed { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(7px); } }
+      @keyframes twinkle { 0%, 100% { opacity: 0.42; } 50% { opacity: 0.88; } }
+      @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) {
+        .float-slow, .float-med, .twinkle-a, .twinkle-b, .spin-slow { animation: none !important; }
+      }
+    </style>
+
     <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FBF7F2"/>
       <stop offset="50%" stop-color="#FAF6F0"/>
-      <stop offset="100%" stop-color="#F6EFE5"/>
+      <stop offset="100%" stop-color="#F5EDE3"/>
     </linearGradient>
-
-    <radialGradient id="auraLeftL" cx="10%" cy="22%" r="32%">
-      <stop offset="0%" stop-color="#F2B892" stop-opacity="0.22"/>
-      <stop offset="55%" stop-color="#F7DFC2" stop-opacity="0.11"/>
+    <radialGradient id="auraLeftL" cx="8%" cy="22%" r="32%">
+      <stop offset="0%" stop-color="#F2B892" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#F7DFC2" stop-opacity="0.09"/>
       <stop offset="100%" stop-color="#FAF6F0" stop-opacity="0"/>
     </radialGradient>
-
-    <radialGradient id="auraRightL" cx="92%" cy="74%" r="30%">
-      <stop offset="0%" stop-color="#F2C892" stop-opacity="0.20"/>
-      <stop offset="50%" stop-color="#F5CBA7" stop-opacity="0.10"/>
+    <radialGradient id="auraRightL" cx="94%" cy="76%" r="34%">
+      <stop offset="0%" stop-color="#F2C892" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#F5CBA7" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#FAF6F0" stop-opacity="0"/>
     </radialGradient>
-
-    <radialGradient id="auraTopRightL" cx="90%" cy="16%" r="24%">
-      <stop offset="0%" stop-color="#F8DDA8" stop-opacity="0.20"/>
-      <stop offset="55%" stop-color="#F2B892" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#FAF6F0" stop-opacity="0"/>
-    </radialGradient>
-
     <linearGradient id="goldLineL" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#C98A3A" stop-opacity="0.72"/>
-      <stop offset="50%" stop-color="#B86B35" stop-opacity="0.50"/>
-      <stop offset="100%" stop-color="#8F5528" stop-opacity="0.24"/>
+      <stop offset="0%" stop-color="#C98A3A" stop-opacity="0.68"/>
+      <stop offset="50%" stop-color="#B86B35" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#8F5528" stop-opacity="0.18"/>
     </linearGradient>
-
     <linearGradient id="terraFlowerL" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#F2A472"/>
       <stop offset="50%" stop-color="#D97042"/>
       <stop offset="100%" stop-color="#B04820"/>
     </linearGradient>
-
     <radialGradient id="emberHaloL" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#E88A5E" stop-opacity="0.34"/>
-      <stop offset="58%" stop-color="#F5CBA7" stop-opacity="0.14"/>
+      <stop offset="0%" stop-color="#E88A5E" stop-opacity="0.30"/>
+      <stop offset="58%" stop-color="#F5CBA7" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#F5CBA7" stop-opacity="0"/>
     </radialGradient>
-
-    <radialGradient id="goldHaloL" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#D99838" stop-opacity="0.30"/>
-      <stop offset="58%" stop-color="#F7DFA8" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#F7DFA8" stop-opacity="0"/>
-    </radialGradient>
-
-    <linearGradient id="crestFillL" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#D97042" stop-opacity="0.20"/>
-      <stop offset="55%" stop-color="#C98A3A" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#F2EAE0" stop-opacity="0.24"/>
-    </linearGradient>
   </defs>
 
-  <style>
-    .float-slow { animation: floatSlow 9.4s ease-in-out infinite; }
-    .float-med { animation: floatMed 7.2s ease-in-out infinite; }
-    .twinkle-a { animation: twinkle 4.6s ease-in-out infinite; }
-    .twinkle-b { animation: twinkle 5.8s ease-in-out 1.4s infinite; }
-    .twinkle-c { animation: twinkle 4.0s ease-in-out 2.2s infinite; }
-    .spin-slow { animation: spinSlow 54s linear infinite; transform-box: fill-box; transform-origin: center; }
-    .spin-rev { animation: spinRev 68s linear infinite; transform-box: fill-box; transform-origin: center; }
-    @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
-    @keyframes floatMed { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(7px); } }
-    @keyframes twinkle { 0%, 100% { opacity: 0.48; } 50% { opacity: 0.94; } }
-    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
-    @media (prefers-reduced-motion: reduce) {
-      .float-slow, .float-med, .twinkle-a, .twinkle-b, .twinkle-c, .spin-slow, .spin-rev { animation: none !important; }
-    }
-  </style>
-
-  <!-- Warm Ivory Parchment backdrop (central 56% x:350..1250 completely clean) -->
+  <!-- Ivory parchment ambient backdrop (central 56% empty; ZERO 4-point stars, ZERO bottom-right badge) -->
   <rect width="1600" height="900" fill="url(#bgLight)"/>
   <rect width="1600" height="900" fill="url(#auraLeftL)"/>
   <rect width="1600" height="900" fill="url(#auraRightL)"/>
-  <rect width="1600" height="900" fill="url(#auraTopRightL)"/>
 
-  <!-- LEFT MARGIN DECORATION (x: 0..310) -->
-  <g opacity="0.88">
-    <circle cx="48" cy="112" r="186" fill="none" stroke="url(#goldLineL)" stroke-width="1.2" opacity="0.58"/>
-    <circle cx="48" cy="112" r="142" fill="none" stroke="#C96438" stroke-width="1" stroke-dasharray="4 8" opacity="0.40" class="spin-slow"/>
-    <circle cx="48" cy="112" r="94" fill="none" stroke="url(#goldLineL)" stroke-width="0.9" opacity="0.44"/>
+  <!-- LEFT MARGIN AMBIENT CHRYSANTHEMUM & MERIDIAN ARCS (x: 0..310) -->
+  <g opacity="0.86">
+    <circle cx="32" cy="112" r="204" fill="none" stroke="url(#goldLineL)" stroke-width="1.2" opacity="0.50"/>
+    <circle cx="32" cy="112" r="154" fill="none" stroke="#C96438" stroke-width="0.95" stroke-dasharray="4 8" opacity="0.38" class="spin-slow"/>
 
-    <polyline points="68,190 136,144 202,162 248,98" fill="none" stroke="url(#goldLineL)" stroke-width="1.15" opacity="0.62"/>
-    <line x1="136" y1="144" x2="112" y2="258" stroke="#C96438" stroke-width="0.9" stroke-dasharray="3 5" opacity="0.38"/>
-
-    <!-- Terracotta Geometric Sunburst Node -->
-    <g transform="translate(136,144)">
-      <g class="twinkle-a">
-        <circle r="24" fill="url(#emberHaloL)"/>
-        <g fill="url(#terraFlowerL)" opacity="0.86">
-          <polygon points="0,-16 1.5,-5 0,-3.5 -1.5,-5" transform="rotate(0)"/>
-          <polygon points="0,-16 1.5,-5 0,-3.5 -1.5,-5" transform="rotate(45)"/>
-          <polygon points="0,-16 1.5,-5 0,-3.5 -1.5,-5" transform="rotate(90)"/>
-          <polygon points="0,-16 1.5,-5 0,-3.5 -1.5,-5" transform="rotate(135)"/>
-          <polygon points="0,-16 1.5,-5 0,-3.5 -1.5,-5" transform="rotate(180)"/>
-          <polygon points="0,-16 1.5,-5 0,-3.5 -1.5,-5" transform="rotate(225)"/>
-          <polygon points="0,-16 1.5,-5 0,-3.5 -1.5,-5" transform="rotate(270)"/>
-          <polygon points="0,-16 1.5,-5 0,-3.5 -1.5,-5" transform="rotate(315)"/>
-        </g>
-        <circle r="3" fill="#FFF8EE"/>
-      </g>
-    </g>
-
-    <!-- Warm Ochre Gold Star -->
-    <g transform="translate(248,98)">
-      <g class="twinkle-b">
-        <circle r="20" fill="url(#goldHaloL)"/>
-        <path d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12 Z" fill="#D4953A" opacity="0.82"/>
-      </g>
-    </g>
-
-    <!-- Floating Mid-Left Geometric Sunburst -->
-    <g transform="translate(106,438)">
+    <g transform="translate(154,174)">
       <g class="float-slow">
-        <g fill="url(#terraFlowerL)" opacity="0.76">
-          <polygon points="0,-19 1.7,-5.5 0,-3.8 -1.7,-5.5" transform="rotate(0)"/>
-          <polygon points="0,-19 1.7,-5.5 0,-3.8 -1.7,-5.5" transform="rotate(45)"/>
-          <polygon points="0,-19 1.7,-5.5 0,-3.8 -1.7,-5.5" transform="rotate(90)"/>
-          <polygon points="0,-19 1.7,-5.5 0,-3.8 -1.7,-5.5" transform="rotate(135)"/>
-          <polygon points="0,-19 1.7,-5.5 0,-3.8 -1.7,-5.5" transform="rotate(180)"/>
-          <polygon points="0,-19 1.7,-5.5 0,-3.8 -1.7,-5.5" transform="rotate(225)"/>
-          <polygon points="0,-19 1.7,-5.5 0,-3.8 -1.7,-5.5" transform="rotate(270)"/>
-          <polygon points="0,-19 1.7,-5.5 0,-3.8 -1.7,-5.5" transform="rotate(315)"/>
+        <circle r="32" fill="url(#emberHaloL)"/>
+        <g fill="url(#terraFlowerL)" opacity="0.72">
+          <ellipse rx="2.6" ry="20" transform="rotate(0)"/>
+          <ellipse rx="2.6" ry="20" transform="rotate(30)"/>
+          <ellipse rx="2.6" ry="20" transform="rotate(60)"/>
+          <ellipse rx="2.6" ry="20" transform="rotate(90)"/>
+          <ellipse rx="2.6" ry="20" transform="rotate(120)"/>
+          <ellipse rx="2.6" ry="20" transform="rotate(150)"/>
         </g>
-        <circle r="3.4" fill="#FFF8EE"/>
+        <circle r="5.5" fill="#FAF6F0" stroke="#B54A22" stroke-width="1.2"/>
       </g>
     </g>
 
-    <!-- Lower-left botanical ribbon arcs -->
-    <path d="M-20,760 C60,692 160,722 250,820" fill="none" stroke="url(#goldLineL)" stroke-width="1.2" opacity="0.48"/>
-    <path d="M-10,795 C80,735 170,765 245,860" fill="none" stroke="#C96438" stroke-width="0.9" stroke-dasharray="3 6" opacity="0.32"/>
-    <g transform="translate(168,754)">
+    <g transform="translate(238,108)">
+      <g class="twinkle-a">
+        <g fill="#D4953A" opacity="0.68">
+          <ellipse rx="1.6" ry="11" transform="rotate(0)"/>
+          <ellipse rx="1.6" ry="11" transform="rotate(45)"/>
+          <ellipse rx="1.6" ry="11" transform="rotate(90)"/>
+          <ellipse rx="1.6" ry="11" transform="rotate(135)"/>
+        </g>
+        <circle r="2.6" fill="#FFFDF9"/>
+      </g>
+    </g>
+
+    <path d="M-24,740 C68,676 172,714 268,828" fill="none" stroke="url(#goldLineL)" stroke-width="1.2" opacity="0.46"/>
+    <path d="M-12,778 C82,720 176,756 254,864" fill="none" stroke="#C96438" stroke-width="0.9" stroke-dasharray="3 7" opacity="0.32"/>
+    <g transform="translate(132,744)">
       <g class="float-med">
-        <path d="M0,-11 Q2,-2 11,0 Q2,2 0,11 Q-2,2 -11,0 Q-2,-2 0,-11 Z" fill="#D4953A" opacity="0.72"/>
+        <g fill="url(#terraFlowerL)" opacity="0.54">
+          <ellipse rx="2.1" ry="15" transform="rotate(15)"/>
+          <ellipse rx="2.1" ry="15" transform="rotate(45)"/>
+          <ellipse rx="2.1" ry="15" transform="rotate(75)"/>
+          <ellipse rx="2.1" ry="15" transform="rotate(105)"/>
+          <ellipse rx="2.1" ry="15" transform="rotate(135)"/>
+          <ellipse rx="2.1" ry="15" transform="rotate(165)"/>
+        </g>
+        <circle r="3.6" fill="#FAF6F0"/>
       </g>
     </g>
 
-    <circle cx="64" cy="310" r="2.1" fill="#B8762C" opacity="0.46" class="twinkle-c"/>
-    <circle cx="212" cy="278" r="1.8" fill="#C4572C" opacity="0.42" class="twinkle-a"/>
-    <circle cx="48" cy="590" r="2" fill="#B8762C" opacity="0.44" class="twinkle-b"/>
-    <circle cx="228" cy="542" r="1.7" fill="#8F5528" opacity="0.38" class="twinkle-c"/>
-    <circle cx="88" cy="680" r="2.1" fill="#C4572C" opacity="0.40" class="twinkle-a"/>
+    <circle cx="88" cy="340" r="2.2" fill="#B8762C" opacity="0.46" class="twinkle-b"/>
+    <circle cx="216" cy="396" r="1.8" fill="#C4572C" opacity="0.42" class="twinkle-a"/>
+    <circle cx="66" cy="548" r="2.0" fill="#B8762C" opacity="0.44" class="twinkle-b"/>
+    <circle cx="222" cy="618" r="1.6" fill="#8F5528" opacity="0.36" class="twinkle-a"/>
   </g>
 
-  <!-- RIGHT MARGIN DECORATION (x: 1290..1600) -->
-  <g opacity="0.88">
-    <g transform="translate(1468,154)">
+  <!-- RIGHT MARGIN AMBIENT CHRYSANTHEMUM & MERIDIAN ARCS (x: 1290..1600, no bottom-right badge) -->
+  <g opacity="0.86">
+    <path d="M1354,76 C1442,134 1528,154 1624,132" fill="none" stroke="url(#goldLineL)" stroke-width="1.15" opacity="0.46"/>
+    <path d="M1392,108 C1468,156 1544,174 1624,160" fill="none" stroke="#C96438" stroke-width="0.9" stroke-dasharray="4 7" opacity="0.34"/>
+    <g transform="translate(1482,164)">
       <g class="float-slow">
-        <circle r="52" fill="none" stroke="url(#goldLineL)" stroke-width="1.2" opacity="0.56"/>
-        <circle r="38" fill="none" stroke="#C96438" stroke-width="0.9" stroke-dasharray="3 6" opacity="0.42"/>
-        <ellipse cx="0" cy="0" rx="74" ry="20" transform="rotate(-22)" fill="none" stroke="url(#goldLineL)" stroke-width="1.05" opacity="0.48"/>
-        <g fill="url(#terraFlowerL)" opacity="0.78">
-          <polygon points="0,-24 1.8,-7 0,-5 -1.8,-7" transform="rotate(0)"/>
-          <polygon points="0,-24 1.8,-7 0,-5 -1.8,-7" transform="rotate(60)"/>
-          <polygon points="0,-24 1.8,-7 0,-5 -1.8,-7" transform="rotate(120)"/>
-          <polygon points="0,-24 1.8,-7 0,-5 -1.8,-7" transform="rotate(180)"/>
-          <polygon points="0,-24 1.8,-7 0,-5 -1.8,-7" transform="rotate(240)"/>
-          <polygon points="0,-24 1.8,-7 0,-5 -1.8,-7" transform="rotate(300)"/>
+        <circle r="28" fill="url(#emberHaloL)"/>
+        <g fill="url(#terraFlowerL)" opacity="0.68">
+          <ellipse rx="2.4" ry="18" transform="rotate(0)"/>
+          <ellipse rx="2.4" ry="18" transform="rotate(30)"/>
+          <ellipse rx="2.4" ry="18" transform="rotate(60)"/>
+          <ellipse rx="2.4" ry="18" transform="rotate(90)"/>
+          <ellipse rx="2.4" ry="18" transform="rotate(120)"/>
+          <ellipse rx="2.4" ry="18" transform="rotate(150)"/>
         </g>
-        <g fill="#C98A3A" opacity="0.68">
-          <polygon points="0,-16 1.2,-7 0,-5 -1.2,-7" transform="rotate(30)"/>
-          <polygon points="0,-16 1.2,-7 0,-5 -1.2,-7" transform="rotate(90)"/>
-          <polygon points="0,-16 1.2,-7 0,-5 -1.2,-7" transform="rotate(150)"/>
-          <polygon points="0,-16 1.2,-7 0,-5 -1.2,-7" transform="rotate(210)"/>
-          <polygon points="0,-16 1.2,-7 0,-5 -1.2,-7" transform="rotate(270)"/>
-          <polygon points="0,-16 1.2,-7 0,-5 -1.2,-7" transform="rotate(330)"/>
-        </g>
-        <circle r="4.5" fill="#FAF6F0" stroke="#C98A3A" stroke-width="1.3"/>
+        <circle r="4.8" fill="#FAF6F0" stroke="#B54A22" stroke-width="1.2"/>
       </g>
     </g>
 
-    <g transform="translate(1396,192)">
-      <g class="twinkle-a">
-        <path d="M0,-11 Q2,-2 11,0 Q2,2 0,11 Q-2,2 -11,0 Q-2,-2 0,-11 Z" fill="#D4953A" opacity="0.78"/>
-      </g>
-    </g>
-
-    <g transform="translate(1504,424)">
+    <circle cx="1588" cy="868" r="230" fill="none" stroke="url(#goldLineL)" stroke-width="1.15" opacity="0.40"/>
+    <circle cx="1588" cy="868" r="176" fill="none" stroke="#C96438" stroke-width="0.95" stroke-dasharray="5 9" opacity="0.32"/>
+    <g transform="translate(1494,768)" opacity="0.42">
       <g class="float-med">
-        <circle r="16" fill="url(#emberHaloL)"/>
-        <path d="M0,-10 Q1.8,-1.8 10,0 Q1.8,1.8 0,10 Q-1.8,1.8 -10,0 Q-1.8,-1.8 0,-10 Z" fill="#D97042" opacity="0.74"/>
+        <g fill="url(#terraFlowerL)">
+          <ellipse rx="3.4" ry="29" transform="rotate(0)"/>
+          <ellipse rx="3.4" ry="29" transform="rotate(30)"/>
+          <ellipse rx="3.4" ry="29" transform="rotate(60)"/>
+          <ellipse rx="3.4" ry="29" transform="rotate(90)"/>
+          <ellipse rx="3.4" ry="29" transform="rotate(120)"/>
+          <ellipse rx="3.4" ry="29" transform="rotate(150)"/>
+        </g>
+        <circle r="7.5" fill="#FAF6F0" stroke="#B54A22" stroke-width="1.3"/>
       </g>
     </g>
-    <g transform="translate(1372,492)">
+
+    <g transform="translate(1394,458)">
       <g class="twinkle-b">
-        <circle r="14" fill="url(#goldHaloL)"/>
-        <path d="M0,-9 Q1.6,-1.6 9,0 Q1.6,1.6 0,9 Q-1.6,1.6 -9,0 Q-1.6,-1.6 0,-9 Z" fill="#C98A3A" opacity="0.74"/>
+        <g fill="#D4953A" opacity="0.64">
+          <ellipse rx="1.4" ry="9.5" transform="rotate(0)"/>
+          <ellipse rx="1.4" ry="9.5" transform="rotate(45)"/>
+          <ellipse rx="1.4" ry="9.5" transform="rotate(90)"/>
+          <ellipse rx="1.4" ry="9.5" transform="rotate(135)"/>
+        </g>
+        <circle r="2.2" fill="#FFFDF9"/>
       </g>
     </g>
 
-    <!-- Lower-right Abstract Geometric Sunburst Meridian Astrolabe (no literal book) -->
-    <g transform="translate(1472,756)" opacity="0.82">
-      <circle r="92" fill="none" stroke="url(#goldLineL)" stroke-width="1.1" stroke-dasharray="5 7" class="spin-rev"/>
-      <circle r="68" fill="none" stroke="#C96438" stroke-width="0.9" opacity="0.40"/>
-      <ellipse cx="0" cy="0" rx="84" ry="22" transform="rotate(-18)" fill="none" stroke="url(#goldLineL)" stroke-width="1" opacity="0.48"/>
-      <g class="float-slow">
-        <g fill="url(#terraFlowerL)" opacity="0.82">
-          <polygon points="0,-42 3,-11 0,-8 -3,-11" transform="rotate(0)"/>
-          <polygon points="0,-42 3,-11 0,-8 -3,-11" transform="rotate(60)"/>
-          <polygon points="0,-42 3,-11 0,-8 -3,-11" transform="rotate(120)"/>
-          <polygon points="0,-42 3,-11 0,-8 -3,-11" transform="rotate(180)"/>
-          <polygon points="0,-42 3,-11 0,-8 -3,-11" transform="rotate(240)"/>
-          <polygon points="0,-42 3,-11 0,-8 -3,-11" transform="rotate(300)"/>
-        </g>
-        <g fill="#C98A3A" opacity="0.70">
-          <polygon points="0,-30 2,-11 0,-8 -2,-11" transform="rotate(30)"/>
-          <polygon points="0,-30 2,-11 0,-8 -2,-11" transform="rotate(90)"/>
-          <polygon points="0,-30 2,-11 0,-8 -2,-11" transform="rotate(150)"/>
-          <polygon points="0,-30 2,-11 0,-8 -2,-11" transform="rotate(210)"/>
-          <polygon points="0,-30 2,-11 0,-8 -2,-11" transform="rotate(270)"/>
-          <polygon points="0,-30 2,-11 0,-8 -2,-11" transform="rotate(330)"/>
-        </g>
-        <circle r="9" fill="#FAF6F0" stroke="url(#goldLineL)" stroke-width="1.5"/>
-        <circle r="3.2" fill="#B54A22"/>
-      </g>
-    </g>
-
-    <circle cx="1348" cy="112" r="1.8" fill="#B8762C" opacity="0.46" class="twinkle-c"/>
-    <circle cx="1548" cy="296" r="2.1" fill="#C4572C" opacity="0.42" class="twinkle-a"/>
-    <circle cx="1420" cy="340" r="1.6" fill="#8F5528" opacity="0.38" class="twinkle-b"/>
-    <circle cx="1526" cy="576" r="2.0" fill="#B8762C" opacity="0.42" class="twinkle-c"/>
-    <circle cx="1344" cy="662" r="1.8" fill="#C4572C" opacity="0.42" class="twinkle-a"/>
+    <circle cx="1364" cy="236" r="1.9" fill="#B8762C" opacity="0.44" class="twinkle-a"/>
+    <circle cx="1532" cy="348" r="2.2" fill="#C4572C" opacity="0.40" class="twinkle-b"/>
+    <circle cx="1518" cy="566" r="1.8" fill="#B8762C" opacity="0.42" class="twinkle-a"/>
+    <circle cx="1352" cy="704" r="2.0" fill="#C4572C" opacity="0.40" class="twinkle-b"/>
   </g>
 </svg>
